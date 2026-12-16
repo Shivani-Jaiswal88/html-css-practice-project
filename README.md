@@ -7,4 +7,4 @@ Practicing HTML and CSS by building small projects to improve my HTML structure,
 
 Project URL:
 
-Live Demo([https://shivani-jaiswal88.github.io/html-css-practice-project/abdul-kalam-bio/])
+https://shivani-jaiswal88.github.io/html-css-practice-project/abdul-kalam-bio/
