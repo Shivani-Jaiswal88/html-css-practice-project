@@ -3,7 +3,7 @@ Practicing HTML and CSS by building small projects to improve my HTML structure,
 
 #1 A.P.J. Abdul Kalam Biography
 
-.This is a simple biography website about Dr. A.P.J. Abdul Kalam, created using HTML and CSS.
+This is a simple biography website about Dr. A.P.J. Abdul Kalam, created using HTML and CSS.
 
 Project URL:
 
