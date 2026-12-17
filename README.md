@@ -8,3 +8,11 @@ Practicing HTML and CSS by building small projects to improve my HTML structure,
 Project URL:
 
 https://shivani-jaiswal88.github.io/html-css-practice-project/abdul-kalam-bio/
+
+#2 Job Application Form
+
+I created this project to improve my HTML structure, learn CSS Grid, and practice responsive web design.
+
+Project URL:
+
+https://shivani-jaiswal88.github.io/html-css-practice-project/job-application/
