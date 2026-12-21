@@ -12,7 +12,7 @@ body {
 }
 
 .landing-img {
-    background-image: url(/.images/developer.png);
+    background-image: url(./images/developer.png);
     height: 100vh;
     background-repeat: no-repeat;
     background-position: center;
