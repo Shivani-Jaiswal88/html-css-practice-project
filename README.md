@@ -24,3 +24,12 @@ A simple Parallax Scrolling Website created using HTML and CSS. This project hel
 Project URL:
 
 https://shivani-jaiswal88.github.io/html-css-practice-project/parallax-website/
+
+
+#4. Landing Page
+
+A simple landing page website created using HTML and CSS. This project helped me practice background images, HTML structure, and responsive design.
+
+Project URL: 
+
+https://shivani-jaiswal88.github.io/html-css-practice-project/landing-page/
